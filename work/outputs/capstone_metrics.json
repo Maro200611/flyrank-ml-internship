@@ -1,0 +1,144 @@
+{
+  "slice": {
+    "rows": 30000,
+    "pages_modelled": 9785,
+    "clients": 28,
+    "clients_evaluated": 23,
+    "floor": 5,
+    "base_rate": 0.364
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "pages": 3406,
+      "clients": 1,
+      "base_rate": 0.403,
+      "traffic_only_p10": 0.9,
+      "traffic_only_auc": 0.644,
+      "rule_p10": 0.9,
+      "rule_auc": 0.623,
+      "logreg_p10": 0.8,
+      "logreg_auc": 0.484,
+      "hgb_p10": 0.7,
+      "hgb_auc": 0.469
+    },
+    {
+      "fold": 2,
+      "pages": 2640,
+      "clients": 1,
+      "base_rate": 0.097,
+      "traffic_only_p10": 0.3,
+      "traffic_only_auc": 0.521,
+      "rule_p10": 0.4,
+      "rule_auc": 0.503,
+      "logreg_p10": 0.4,
+      "logreg_auc": 0.611,
+      "hgb_p10": 0.4,
+      "hgb_auc": 0.613
+    },
+    {
+      "fold": 3,
+      "pages": 1245,
+      "clients": 8,
+      "base_rate": 0.459,
+      "traffic_only_p10": 1.0,
+      "traffic_only_auc": 0.534,
+      "rule_p10": 1.0,
+      "rule_auc": 0.529,
+      "logreg_p10": 0.7,
+      "logreg_auc": 0.615,
+      "hgb_p10": 0.8,
+      "hgb_auc": 0.584
+    },
+    {
+      "fold": 4,
+      "pages": 1247,
+      "clients": 8,
+      "base_rate": 0.52,
+      "traffic_only_p10": 0.8,
+      "traffic_only_auc": 0.52,
+      "rule_p10": 0.8,
+      "rule_auc": 0.498,
+      "logreg_p10": 0.8,
+      "logreg_auc": 0.581,
+      "hgb_p10": 0.7,
+      "hgb_auc": 0.552
+    },
+    {
+      "fold": 5,
+      "pages": 1247,
+      "clients": 10,
+      "base_rate": 0.573,
+      "traffic_only_p10": 0.8,
+      "traffic_only_auc": 0.541,
+      "rule_p10": 0.8,
+      "rule_auc": 0.535,
+      "logreg_p10": 0.9,
+      "logreg_auc": 0.532,
+      "hgb_p10": 0.8,
+      "hgb_auc": 0.516
+    }
+  ],
+  "pooled_precision_at_10": {
+    "traffic_only": 0.76,
+    "rule": 0.78,
+    "logreg": 0.72,
+    "hgb": 0.68
+  },
+  "within_client_precision_at_3": {
+    "traffic_only": {
+      "precision_at_3": 0.638,
+      "clients": 23
+    },
+    "rule": {
+      "precision_at_3": 0.623,
+      "clients": 23
+    },
+    "logreg": {
+      "precision_at_3": 0.754,
+      "clients": 23
+    },
+    "hgb": {
+      "precision_at_3": 0.754,
+      "clients": 23
+    }
+  },
+  "auc": {
+    "traffic_only": 0.552,
+    "rule": 0.538,
+    "logreg": 0.565,
+    "hgb": 0.547
+  },
+  "best_model": "logreg",
+  "coefficients": {
+    "intent: unknown": -0.887,
+    "word count": -0.858,
+    "type: keyword article": -0.655,
+    "type: feedly article": -0.302,
+    "log impressions (earlier 30d)": -0.301,
+    "page age (days)": -0.233,
+    "keyword competition": -0.044,
+    "days since last update": -0.03,
+    "keyword CPC": 0.005,
+    "intent: commercial": 0.016,
+    "intent: informational": 0.029,
+    "keyword search volume": 0.035,
+    "intent: transactional": 0.135,
+    "clicks (earlier 30d)": 0.238,
+    "CTR (earlier 30d)": 0.302,
+    "log sessions (earlier 30d)": 0.313,
+    "intent: navigational": 0.817,
+    "type: comparison article": 1.066
+  },
+  "queue": {
+    "pages": 9785,
+    "top20_share_declined": 0.8,
+    "top20_sessions_at_stake": 19656,
+    "action_counts": {
+      "Rewrite title/meta (weak CTR on real impressions)": 7140,
+      "Monitor only": 1341,
+      "Refresh the content (stale)": 1034,
+      "Manual review first (big page, no single weak signal)": 270
+    }
+  }
+}
