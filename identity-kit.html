@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marwan Khaled - identity kit</title>
+<link rel="icon" href="assets/mk-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#12100E; --paper:#FAF8F5; --accent:#2F6F4E; --muted:#6B6560;
+    --head:"Space Grotesk",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);line-height:1.6}
+  main{max-width:760px;margin:0 auto;padding:56px 24px 80px}
+  header{display:flex;align-items:center;gap:16px;margin-bottom:40px}
+  header img{width:56px;height:56px}
+  h1{font-family:var(--head);font-size:34px;line-height:1.15;margin:0}
+  h2{font-family:var(--head);font-size:19px;margin:36px 0 12px;letter-spacing:.01em}
+  p{margin:0 0 12px}
+  .muted{color:var(--muted);font-size:14px}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor}
+  table{border-collapse:collapse;width:100%;font-size:15px}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #E4DFD7;vertical-align:top}
+  th{font-family:var(--head);font-weight:500;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+  .sw{display:inline-block;width:13px;height:13px;border-radius:3px;border:1px solid #00000018;vertical-align:-2px;margin-right:8px}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px}
+  .type-sample{font-size:26px;font-family:var(--head);margin:4px 0}
+  .type-sample span{font-family:var(--body);font-size:16px;display:block;color:var(--muted)}
+  hr{border:0;border-top:1px solid #E4DFD7;margin:36px 0}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="assets/mk-mark.svg" alt="MK monogram">
+    <div>
+      <h1>Identity kit</h1>
+      <p class="muted">Marwan Khaled - decided once, inherited everywhere</p>
+    </div>
+  </header>
+
+  <h2>Type</h2>
+  <p class="type-sample">Space Grotesk - headings
+    <span>Inter - body text, 16px, line height 1.6. Plain enough to read a table of numbers without squinting.</span>
+  </p>
+
+  <h2>Palette</h2>
+  <table>
+    <tr><th>Role</th><th>Hex</th><th>Use</th></tr>
+    <tr><td>Ink</td><td><span class="sw" style="background:#12100E"></span><code>#12100E</code></td><td>text and headings</td></tr>
+    <tr><td>Paper</td><td><span class="sw" style="background:#FAF8F5"></span><code>#FAF8F5</code></td><td>page background</td></tr>
+    <tr><td>Accent</td><td><span class="sw" style="background:#2F6F4E"></span><code>#2F6F4E</code></td><td>links, one highlight, the monogram</td></tr>
+    <tr><td>Muted</td><td><span class="sw" style="background:#6B6560"></span><code>#6B6560</code></td><td>captions, metadata, rules</td></tr>
+  </table>
+
+  <h2>Logo / favicon</h2>
+  <p><img src="assets/mk-mark.svg" alt="MK monogram" width="56" height="56"> MK in Space Grotesk, ink on paper with one accent rule. Reads at 16px.</p>
+
+  <hr>
+  <h2>Style note</h2>
+  <p>Space Grotesk for headings, Inter for body. Ink <code>#12100E</code> on paper <code>#FAF8F5</code>, one green accent <code>#2F6F4E</code>, muted <code>#6B6560</code> for captions.</p>
+  <p>Mood: calm and plain - a quiet desk, so the notebook screenshots and the numbers are the loudest thing on the page.</p>
+</main>
+</body>
+</html>
