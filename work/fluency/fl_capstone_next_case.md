@@ -20,7 +20,9 @@ Steps, in order:
 
 ## The reminder
 
-A recurring calendar reminder, Mondays at 20:00, titled **"Add one case study"**, starting Monday 4 January 2027, with the next case named in the description. The same thing is tracked as a dated issue on the repo so it is visible from outside my calendar: see `evidence/README.md` for the link and the calendar event.
+A recurring calendar reminder, Mondays at 20:00, titled **"Add one case study"**, starting Monday 4 January 2027, with a popup ten minutes before and the next case named in the description. That is the evidence: one event, repeating weekly, sitting in my own calendar.
+
+Event link (opens in my calendar): https://www.google.com/calendar/event?eid=MHR0ZWlsbm0zMDRkbmFuNDJpZDJ1bnJrczBfMjAyNzAxMDRUMTgwMDAwWiBtYXJ3YW5raGFsaWFkMTZAbQ
 
 ## What stays alive
 
